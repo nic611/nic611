@@ -1,8 +1,10 @@
 Hey, I'm nic 👋
 
-Frontend engineer in Guangzhou — 12 years on the web, the last few years building a large-scale enterprise micro-frontend platform: shell/plugin architecture, shared component libraries, internal CLI tooling, legacy migration.
+Frontend engineer in Guangzhou — 11+ years in frontend, the last five building a large-scale enterprise micro-frontend platform: shell/plugin architecture, shared component libraries, internal CLI tooling, legacy migration.
 
 These days most of my energy goes into making AI do real engineering work — OpenCode and Copilot in the enterprise, Claude Code at home. I build the workflows, not just use them.
+
+Currently going deeper on: server-driven UI and SDK design · Node / TypeScript · AI-assisted code review.
 
 <p align="center"><img src="assets/dep-doctor-demo.svg" width="520" alt="dep-doctor scanning the migration lab — real output" /></p>
 <p align="center"><sub>dep-doctor scanning the migration lab — real output, no mockups</sub></p>
@@ -16,7 +18,5 @@ These days most of my energy goes into making AI do real engineering work — Op
 - [lit-components-lab](https://github.com/nic611/lit-components-lab) — learning Web Components / Lit in public
 
 **Stack** — JavaScript / TypeScript · React · Webpack → Rspack · Node.js · Jest + Cucumber · Playwright · oxc
-
-**Learning** — Web Components · Lit · GraphQL
 
 📍 Guangzhou · ⚽ Arsenal
